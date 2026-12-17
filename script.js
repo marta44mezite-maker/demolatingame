@@ -217,10 +217,5 @@ const puzzles =
     get("game").hidden = false;    
     get("guess").focus();
   };
-  get("question").shown = function () 
-  {
-      
-    get("grammar").hidden = false;    
-    
-  };
+  
   
