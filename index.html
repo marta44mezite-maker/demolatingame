@@ -16,12 +16,14 @@
 
     img { max-width: 100%; }
 
-    input, button { font: inherit; font-size: 18px; padding: 8px 12px; margin: 4px; border-radius: 6px; }    button { cursor: pointer; }
+    input {font: inherit; font-size: 18px; padding: 8px 12px; margin: 4px; border-radius: 6px;}
+    button {font: inherit; font-size: 18px; padding: 8px 12px; background: #3a8f4d; color: #f4f0e6; margin: 4px; border-radius: 6px; }    
+    button { cursor: pointer; }
     #play {font: inherit; font-size: 24px; padding: 12px 15px; background: #3a8f4d; color: white; border: none; }
     #choices button {border: 2px solid #b59f3b; background: #3a3a3c; font: inherit; display: block; width: 100%; margin: 8px 0; font-size: 18px; font-style: italic; background: #3a3a3c; color: white;}
     #question {font: inherit; font-size: 22px; font-weight: 400;}
-    #grammar {font: inherit; font-size: 22px; font-weight: 300; border: 2px solid #b59f3b; border-radius: 10px; background: #3a3a3c; padding: 15px 30px; width: 280px; margin: 20px auto;}
     #message {font: inherit; font-size: 22px; font-weight: 300; color: #3a8f4d; margin-top: 30px;}
+    #grammar:not(:empty) {border: 2px solid #b59f3b; border-radius: 12px; font-size: 20px; background: #3a3a3c; padding: 15px 20px; max-width: 320px; margin: 20px auto; text-align: left; line-height: 1.5;}
 
     h1 { margin-bottom: 0; font-size: 40px; font-weight: bolder; }
     h2 { margin-top: 0px; margin-bottom: 50px; font-size: 22px; font-weight: 400; font-style: italic; }
@@ -47,12 +49,12 @@
             <div class="rules">
                 <h3>Kā spēlēt?</h3>
                 <p>Burtu rūtiņu krāsa mainīsies atkarībā no tā, cik tuvs bija Tavs minējums:
-                    <p> 🟩 pareizais burts, pareizajā vietā<br>
-                        🟨 pareizs burts, bet nepareizajā vietā<br>
-                        ⬛ burts nav izmantots vārdā
+                    <p> 🟩 <b>IBI</b> - pareizais burts, pareizajā vietā<br>
+                        🟨 <b>ALIBI</b> - pareizs burts, bet nepareizajā vietā<br>
+                        ⬛ <b>NIHIL</b> - burts vispār nav izmantots vārdā
                     </p>
                 </p>
-                <p>Pēc tam atbildi uz jautājumu par filmām un uzzini vairāk par atminēto vārdu!</p>
+                <p>Pēc tam atbildi uz jautājumu par kino vai seriāliem, kas citē šo frāzi, un uzzini vairāk par atminēto vārdu!</p>
             </div>
         <button id="play">Sākt!</button>
     </div>
@@ -64,7 +66,7 @@
         <p id="clue"></p>
         <div id="board"></div>
         <input id="guess" maxlength="5" autocomplete="off">
-        <button id="go">Minēt!</button>
+        <button id="go">DIVINA!</button>
         <p id="message"></p>
         <p id="question"></p>
         <img id="shot" hidden alt="Kadrs no filmas">

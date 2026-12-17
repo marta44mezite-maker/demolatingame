@@ -5,19 +5,19 @@ const puzzles =
       word: "CARPE", clue: "____ diem", translation: "Tver dienu!", 
       type: "from",
       options: ["Groundhog Day", "Dead Poets Society", "Troy", "V for Vendetta"], answer: "Dead Poets Society",
-      grammar: "carpo, -psi, -ptum, III [Eng. grab, grip, grasp]"
+      grammar: "<b>N.B.</b><br> carpo, -psi, -ptum, III [Eng. grab, grip, grasp]"
     },
     {
       word: "IACTA", clue: "Alea ____ est", translation: "Kauliņi mesti!", 
       type: "from",
       options: ["Troy", "The Holdovers", "The Odyssey", "B"], answer: "The Holdovers",
-      grammar: "iaciō iēcī, iactus, III [Eng. to make go, cause to go, send; hence, to throw, cast, fling, hurl]"
+      grammar: "<b>N.B.</b><br> iaciō iēcī, iactus, III [Eng. to make go, cause to go, send; hence, to throw, cast, fling, hurl]"
     },
     {
       word: "DOMINE", clue: "Pie Jesu ____, dona eis requiem.", translation: "Žēlsirdīgais Kungs Jēzu, dod viņiem mieru!", 
       type: "from",
       options: ["Primal Fear", "The Omen", "Monty Python and the Holy Grail", "Conclave"], answer: "Monty Python and the Holy Grail",
-      grammar: "grammar"
+      grammar: "<b>N.B.</b> <br> grammar"
     },
     //KUR NAV
     {
@@ -25,7 +25,14 @@ const puzzles =
       type: "not",
       options: ["The Silence of the Lambs", "Austin Powers in Goldmember", "The Lion king", "Harry Potter and the Prisoner of Azkaban"],
       answer: "Harry Potter and the Prisoner of Azkaban",
-      grammar: "grammar"
+      grammar: "<b>N.B.</b><br> grammar"
+    },
+    {
+      word: "BRUTE", clue: "Et tu, _____?", translation: "",
+      type: "not",
+      options: ["Mean Girls ", "Austin Powers in Goldmember", "The Lion King", "Harry Potter and the Prisoner of Azkaban"],
+      answer: "Harry Potter and the Prisoner of Azkaban",
+      grammar: "<b>N.B.</b><br> grammar"
     },
   ];
   
@@ -156,9 +163,9 @@ const puzzles =
 
   const questions = 
   {
-    from: "No kuras filmas ir šis citāts?",
-    not: "Kurā filmā šis citāts NAV iekļauts?",
-    shown: "No kuras filmas ir šis kadrs?"
+    from: "Kurā filmā iekļauts šis spārnotais teiciens?",
+    not: "Kurā filmā šis spārnotais teiciens NAV iekļauts?",
+    shown: "Kurā filmā redzams šāds kadrs ar latīņu teicienu?"
   };
   
   function askMovie() 
@@ -189,7 +196,7 @@ const puzzles =
     get("choices").textContent = "";
     const start = choice === p.answer ? "Pareizi! " : "Nepareizi... ";
     get("question").textContent = start + "Pareizā atbilde: " + p.answer;
-    get("grammar").textContent = p.grammar;
+    get("grammar").innerHTML = p.grammar;
     get("next").hidden = false;
   }
 
