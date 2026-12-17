@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DICTUM - Latīņu teicieni</title>
   <style>
-    body { font-family: Georgia, 'Times New Roman', Times, serif; background: #121213; color: #f4f0e6; text-align: center; padding: 16px; }
+    body { font-family: Georgia, 'Times New Roman', Times, serif; background: #252526; color: #f4f0e6; text-align: center; padding: 16px; }
     main { max-width: 460px; margin: auto; }
     .tile { display: inline-block; width: 44px; height: 44px; line-height: 44px; margin: 3px; vertical-align: top; color: white; font-size: 24px; border-radius: 4px; border: 2px solid #55545c; }
     .row { display: flex; justify-content: center; }
@@ -13,35 +13,41 @@
     .green { background: #538d4e; border-color: #538d4e; }
     .yellow { background: #b59f3b; border-color: #b59f3b; }
     .grey { background: #3a3a3c; border-color: #3a3a3c; }
-    input, button { font: inherit; font-size: 18px; padding: 8px 12px; margin: 4px; border-radius: 6px; }    button { cursor: pointer; }
+
     img { max-width: 100%; }
-    #play { font-size: 24px; padding: 12px 15px; background: #3a8f4d; color: white; border: none; }
 
+    input, button { font: inherit; font-size: 18px; padding: 8px 12px; margin: 4px; border-radius: 6px; }    button { cursor: pointer; }
+    #play {font: inherit; font-size: 24px; padding: 12px 15px; background: #3a8f4d; color: white; border: none; }
+    #choices button {border: 2px solid #b59f3b; background: #3a3a3c; font: inherit; display: block; width: 100%; margin: 8px 0; font-size: 18px; font-style: italic; background: #3a3a3c; color: white;}
+    #question {font: inherit; font-size: 22px; font-weight: 400;}
+    #grammar {font: inherit; font-size: 22px; font-weight: 300; border: 2px solid #b59f3b; border-radius: 10px; background: #3a3a3c; padding: 15px 30px; width: 280px; margin: 20px auto;}
+    #message {font: inherit; font-size: 22px; font-weight: 300; color: #3a8f4d; margin-top: 30px;}
 
-    h1 { margin-bottom: 0; font-size: 40px; font-weight: 700; }
-    h2 { margin-top: 0px; font-size: 22px; font-weight: 400; font-style: italic; }
+    h1 { margin-bottom: 0; font-size: 40px; font-weight: bolder; }
+    h2 { margin-top: 0px; margin-bottom: 50px; font-size: 22px; font-weight: 400; font-style: italic; }
     h3 { margin-top: 6px; font-size: 22px; font-weight: 700; }
-    .rules {border: 2px solid #b59f3b;   
-      border-radius: 10px;           
-      background: #3a3a3c;           
-      padding: 15px 30px;            
-      width: 280px;
-      margin: 30px auto;                
-      text-align: center; }
-    .rules p {text-align: left; font-size: 13px;}
+    
+    .rules {border: 2px solid #b59f3b; border-radius: 10px; background: #3a3a3c; padding: 15px 30px; width: 400px; margin: 20px auto; font-family: Georgia, 'Times New Roman', Times, serif; text-align: center; }
+    .rules p {text-align: left; font-size: 16px;}
 
     [hidden] { display: none !important; }
+
+    .end-title  { font-size: 48px; color: #3a8f4d; vertical-align: middle; margin-top:30px}
+    .end-latin  { font-size: 38px; font-style: italic; font-weight: bold;}
+    .end-translation {font-size: 30px; color: #b59f3b; font-style: italic;}
+    .end-thanks { font-size: 38px; font-weight: bold; margin-top: 60px; }
+
   </style>
 </head>
 <body>
     <div id="start">
         <h1>DICTUM</h1>
         <h2>Latīņu spārnotie teicieni kinematogrāfā</h2>
-        <p>6 mēģinājumi uzminēt trūkstošo<br>5-burtu vārdu no spārnotā latīņu teiciena</p>
+        <p>6 mēģinājumi uzminēt trūkstošo 4-6 burtu vārdu no spārnotā latīņu teiciena</p>
             <div class="rules">
                 <h3>Kā spēlēt?</h3>
                 <p>Burtu rūtiņu krāsa mainīsies atkarībā no tā, cik tuvs bija Tavs minējums:
-                    <p> 🟩 pareizais burts pareizajā vietā<br>
+                    <p> 🟩 pareizais burts, pareizajā vietā<br>
                         🟨 pareizs burts, bet nepareizajā vietā<br>
                         ⬛ burts nav izmantots vārdā
                     </p>
@@ -63,7 +69,7 @@
         <p id="question"></p>
         <img id="shot" hidden alt="Kadrs no filmas">
         <div id="choices"></div>
-        <p id="grammar"></p>
+        <p id="grammar" hidden></p>
         <button id="next" hidden>Tālāk</button>
     </div>
 
