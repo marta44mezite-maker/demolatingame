@@ -20,16 +20,18 @@
     button {font: inherit; font-size: 18px; padding: 8px 12px; background: #3a8f4d; color: #f4f0e6; margin: 4px; border-radius: 6px; }    
     button { cursor: pointer; }
     #play {font: inherit; font-size: 24px; padding: 12px 15px; background: #3a8f4d; color: white; border: none; }
-    #choices button {border: 2px solid #b59f3b; background: #3a3a3c; font: inherit; display: block; width: 100%; margin: 8px 0; font-size: 18px; font-style: italic; background: #3a3a3c; color: white;}
+    #choices button {background: #3a3a3c; font: inherit; display: block; width: 100%; margin: 8px 0; font-size: 18px; font-style: italic; font-weight: 600; background: #3a3a3c; color: white;}
     #question {font: inherit; font-size: 22px; font-weight: 400;}
     #message {font: inherit; font-size: 22px; font-weight: 300; color: #3a8f4d; margin-top: 30px;}
-    #grammar:not(:empty) {border: 2px solid #b59f3b; border-radius: 12px; font-size: 20px; background: #3a3a3c; padding: 15px 20px; max-width: 320px; margin: 20px auto; text-align: left; line-height: 1.5;}
+
+    * { box-sizing: border-box; }
+    #grammar:not(:empty) {border: 2px solid #b59f3b; border-radius: 12px; font-size: 20px; background: #3a3a3c; padding: 15px 20px; max-width: 380px; margin: 20px auto; text-align: left; line-height: 1.5;}
 
     h1 { margin-bottom: 0; font-size: 40px; font-weight: bolder; }
     h2 { margin-top: 0px; margin-bottom: 50px; font-size: 22px; font-weight: 400; font-style: italic; }
     h3 { margin-top: 6px; font-size: 22px; font-weight: 700; }
     
-    .rules {border: 2px solid #b59f3b; border-radius: 10px; background: #3a3a3c; padding: 15px 30px; width: 400px; margin: 20px auto; font-family: Georgia, 'Times New Roman', Times, serif; text-align: center; }
+    .rules {border: 2px solid #b59f3b; border-radius: 10px; background: #3a3a3c; padding: 15px 30px; max-width: 400px; margin: 20px auto; font-family: Georgia, 'Times New Roman', Times, serif; text-align: center; }
     .rules p {text-align: left; font-size: 16px;}
 
     [hidden] { display: none !important; }
